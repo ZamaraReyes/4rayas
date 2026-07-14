@@ -1,0 +1,142 @@
+body {
+	color: #fff !important;
+	font-family: "Montserrat", sans-serif !important;
+	background-color: #2e2f30 !important;
+}
+
+h1, .modal p {
+	color: transparent;
+	text-transform: uppercase;
+    font-size: 52px !important;
+	font-weight: 900 !important;
+	margin-bottom: 20px !important;
+	-webkit-text-fill-color: transparent;
+	-webkit-background-clip: text !important;
+	background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(218,187,104,1) 100%);
+}
+
+b {
+	font-weight: 500 !important;
+}
+
+p {
+	color: #f9f9f9;
+	font-weight: 300;
+}
+
+/*body {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}*/
+
+form p {
+	font-size: 18px;
+}
+
+form img {
+	height: auto;
+	width: 120px !important;
+}
+
+.btn-celda, form button {
+	display: flex;
+    align-items: center;
+    justify-content: center;
+	width: 100px !important;
+	height: 100px;
+	padding: 30px;
+	border: 1px solid #fff;
+	background-color: transparent;
+}
+
+.btn-accion {
+	padding: 10px 25px;
+    border-radius: 30px;
+    border: none;
+    border: 1px solid rgba(218,187,104,1);
+    background: rgba(218,187,104,1);
+    color: #212529;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.btn-accion:hover {
+	-webkit-transition: all 0.3s ease-out 0s;
+    -moz-transition: all 0.3s ease-out 0s;
+    -ms-transition: all 0.3s ease-out 0s;
+    -o-transition: all 0.3s ease-out 0s;
+    transition: all 0.3s ease-out 0s;
+	background-color: transparent;
+	color: rgba(218,187,104,1);
+}
+
+.ficha-jugador {
+	overflow: hidden;
+	border-radius: 20px;
+}
+
+.ficha-jugador p {
+	margin-bottom: 0px;
+}
+
+.nombre-jugador {
+	padding: 10px 0;
+	text-align: center;
+    text-transform: uppercase;
+}
+
+.datos-jugador {
+	padding: 20px;
+	text-align: left;
+}
+
+.datos-jugador p {
+	margin-bottom: 4px
+}
+
+.datos-jugador input, .datos-jugador select {
+	width: 100%;
+	outline: none;
+	margin: 5px 0;
+	color: #f9f9f9;
+    font-weight: 300;
+    padding: 5px 10px;
+    border-radius: 6px;
+	background-color: transparent;
+}
+
+.ficha-jugador, .datos-jugador input, .datos-jugador select {
+	border: 1px solid #f9f9f9;
+}
+
+.rojo, .azul {
+	width: 60px;
+	height: 60px;
+	border-radius: 100%;
+}
+
+.rojo {
+	background-color: red;
+}
+
+.azul {
+	background-color: blue;
+}
+
+.error {
+	color: #FF0000;
+}
+
+.invalid-feedback {
+	display:block !important
+}
+
+.modal {
+	top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background-color: rgba(46,47,48,0.8);
+}
